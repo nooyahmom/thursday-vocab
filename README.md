@@ -12,7 +12,7 @@
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리를 건너뛰게 하는 빈 파일 |
 
 - 앱 기능: 📖 단어 카드(그림·영어 단어·영영 뜻·예문) / 🧩 스펠링 블록 / ✏️ 실전 받아쓰기
-- 단어 10개: reindeer, trustworthy, brilliant, antler, graceful, strength, steady, sleigh, muscle, elegance
+- 단어 10개(2026-12-03): complete, relate, explode, concrete, excuse, reptile, mistake, salmon, patchwork, blanket
 - 카드의 영영 뜻과 예문은 같은 모양의 파스텔 박스(영영 뜻=보라, 예문=민트)로 묶여 있고, 각 박스 오른쪽 위 `🔊 듣기` 버튼으로 그 내용을 읽어 줍니다. 한글 발음·음절 표기·한글 뜻은 넣지 않았습니다.
 - 그림은 단어 카드와 스펠링 힌트에서 보이고, 받아쓰기 문제 화면에서는 숨겨져 있습니다. 받아쓰기 **정답 확인** 화면에서만 다시 보입니다.
 
@@ -35,4 +35,4 @@
 
 - 음성은 기기(아이패드/아이폰)에 들어 있는 영어 음성(Siri 목소리)을 씁니다. 소리가 안 나면 음량을 올리고 화면을 한 번 눌러 주세요.
 - 외운 단어 체크와 최고 기록은 브라우저에 저장됩니다. (사생활 보호 모드에서는 저장되지 않을 수 있어요.)
-- 시험 날짜는 `index.html` 안 `var EXAM = new Date(2026, 10, 26);` 한 줄만 고치면 됩니다. (월은 0부터 시작하므로 10 = 11월)
+- 시험 날짜는 `index.html` 안 `var EXAM = new Date(2026, 11, 3);` 한 줄만 고치면 됩니다. (월은 0부터 시작하므로 11 = 12월)
