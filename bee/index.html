@@ -78,6 +78,7 @@ main{max-width:1080px;margin:0 auto;width:100%;padding:6px 16px 10px}
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   font-size:clamp(16px,2.1vmin + 4px,20px);transition:transform .1s,box-shadow .1s,background .15s;color:var(--ink);line-height:1.15}
 .btn:active{transform:translateY(3px)}
+.btn[disabled]{opacity:.45;box-shadow:none !important;transform:none !important;cursor:default}
 .btn-pink{background:var(--pink);box-shadow:0 5px 0 var(--pink-d)}
 .btn-pink:active{box-shadow:0 2px 0 var(--pink-d)}
 .btn-amber{background:var(--honey);box-shadow:0 5px 0 var(--honey-d)}
@@ -495,7 +496,11 @@ main{max-width:1080px;margin:0 auto;width:100%;padding:6px 16px 10px}
     $('poolBar').innerHTML = h;
     $('poolPill').textContent = poolName();
     var n = poolList().length;
-    $('contestInfo').textContent = poolName() + ' · ' + n + (n === 1 ? ' word' : ' words');
+    var startBtn = document.querySelector('[data-act="startContest"]');
+    if (startBtn) startBtn.disabled = !n;
+    $('contestInfo').textContent = n
+      ? poolName() + ' · ' + n + (n === 1 ? ' word' : ' words')
+      : 'No words here yet. Miss a word in Contest first.';
   }
 
   /* ============ render: study ============ */
